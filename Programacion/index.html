@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGE - Registro de Estudiantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema de Gestión de Estudiantes (SIGE)</h1>
+        <nav>
+            <a href="index.html" class="activo">Registro</a>
+            <a href="vista2.html">Ver Reportes y Estadísticas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contenedor-formulario">
+            <h2>Registrar Nuevo Estudiante</h2>
+            
+            <form id="formEstudiante">
+                <div class="grupo-input">
+                    <label for="cedula">Cédula/ID:</label>
+                    <input type="text" id="cedula" placeholder="Ej: 0999999999" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" placeholder="Nombre del estudiante" required>
+                </div>
+
+                <div class="grupo-notas">
+                    <div>
+                        <label for="nota1">Nota 1:</label>
+                        <input type="number" id="nota1" min="0" max="10" step="0.01" required>
+                    </div>
+                    <div>
+                        <label for="nota2">Nota 2:</label>
+                        <input type="number" id="nota2" min="0" max="10" step="0.01" required>
+                    </div>
+                    <div>
+                        <label for="nota3">Nota 3:</label>
+                        <input type="number" id="nota3" min="0" max="10" step="0.01" required>
+                    </div>
+                </div>
+
+                <button type="submit" id="btnGuardar">Guardar Estudiante</button>
+            </form>
+            
+            <div id="mensajeAlerta"></div>
+        </section>
+
+        <section class="lista-previa">
+            <h3>Estudiantes Recientes</h3>
+            <ul id="listaEstudiantesSimple">
+                </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto Final - Desarrollo Web</p>
+    </footer>
+
+    <script src="utils.js"></script>
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>

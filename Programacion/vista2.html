@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGE - Reportes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema de Gestión de Estudiantes (SIGE)</h1>
+        <nav>
+            <a href="index.html">Registro</a>
+            <a href="vista2.html" class="activo">Ver Reportes y Estadísticas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="estadisticas">
+            <h2>Resumen Académico</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Total Estudiantes</h3>
+                    <p id="totalEstudiantes">0</p>
+                </div>
+                <div class="card">
+                    <h3>Promedio General</h3>
+                    <p id="promedioGeneral">0.00</p>
+                </div>
+                <div class="card">
+                    <h3>Aprobados</h3>
+                    <p id="totalAprobados" style="color: green;">0</p>
+                </div>
+                <div class="card">
+                    <h3>Reprobados</h3>
+                    <p id="totalReprobados" style="color: red;">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tabla-datos">
+            <h2>Listado Completo</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Cédula</th>
+                        <th>Nombre</th>
+                        <th>N1</th>
+                        <th>N2</th>
+                        <th>N3</th>
+                        <th>Promedio</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaCuerpo">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto Final - Desarrollo Web</p>
+    </footer>
+
+    <script src="utils.js"></script>
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
